@@ -6,11 +6,11 @@ Um módulo com base no franzininho para uma automação residencial simples e de
 
 ## Passos:
 O Projeto pode ser montado seguindo os passos:
-1. Montagem da placa
-2. Carregar o bootloader para a placa
-3. Upload do código ".brpp" ou ".ino" para a placa alvo
-4. Conectar ao emulador
-5. Se divertir!
+- 1. Confecção do Circuito
+- 2. Carregar o bootloader para a placa
+- 3. Upload do código ".brpp" ou ".ino" para a placa alvo
+- 4. Conectar a tomada (Com cuidado!)
+- 5. Se divertir!
 
 ## Componentes:
 - 1 x Plug tomada Fêmea
@@ -19,13 +19,18 @@ O Projeto pode ser montado seguindo os passos:
 - 2 x Botão Tátil
 - 2 x Conector Borne de dois terminais
 - 1 x Soquete para CI de 8 pernas
-- 1 x LED alto brilho
+- 1 x LED 3mm
 - 1 x Receptor IR
 - 1 x Controle IR
-- 1 x Capacitor de cerâmica 104
-- 1 x Capacitor eletrolítico de 
+- 1 x Capacitor Cerâmico 100nF 50V (104)
+- 1 x Capacitor eletrolítico 10uF 35V
 - 1 x Case para montar tudo (disponível para impressão 3D)
 - 2 x Resistor 68Ω
+- 2 x Resistor 1KΩ 
+- 1 x Resistor 1K5Ω 
+- 1 x Microcontrolador ARRINY85-20PU 
+- 2 x Diodo Zener 3,6V 0,5W
+- 1 x Diodo 1N4148
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
