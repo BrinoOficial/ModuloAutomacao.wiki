@@ -17,7 +17,7 @@ O Projeto pode ser montado seguindo os passos:
 ## Componentes:
 - 1 x Plug tomada Fêmea
 - 1 x Plug tomada Macho
-- 1 x Relé 5V/110V
+- 1 x Relé 5V - 2 Posições - 125V 10A
 - 2 x Botão Tátil
 - 2 x Conector Borne de dois terminais
 - 1 x Soquete para CI de 8 pernas
