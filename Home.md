@@ -33,6 +33,7 @@ O Projeto pode ser montado seguindo os passos:
 - 1 x Microcontrolador ARRINY85-20PU 
 - 2 x Diodo Zener 3,6V 0,5W
 - 1 x Diodo 1N4148
+- 1 x Um pouco de fio de 2,5mm
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
