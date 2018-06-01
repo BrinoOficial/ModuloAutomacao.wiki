@@ -4,7 +4,7 @@
 
 Um módulo com base no franzininho para uma automação residencial simples e de baixo custo. A ideia é utilizar um controle remoto IR qualquer para poder ligar e desligar uma tomada. Com isso é possível controlar coisas como lâmpadas e ventiladores com o clicar de um botão de sua TV.
 
-**Atenção:** Esse projeto envolve tensões de 110/220V, tenha isso em mente e tome todos os cuidados necessários e use ferramentas adequadas para tal!
+**Atenção:** Esse projeto envolve tensões de 110/220V, tenha isso em mente e tome todos os cuidados necessários. Use sempre as ferramentas adequadas!
 
 ## Passos:
 O Projeto pode ser montado seguindo os passos:
