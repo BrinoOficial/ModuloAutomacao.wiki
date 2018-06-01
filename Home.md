@@ -13,9 +13,19 @@ O Projeto pode ser montado seguindo os passos:
 5. Se divertir!
 
 ## Componentes:
-- 1 x Arduino Uno R3
-- 1 x Cabo USB para Arduino Uno
-- 6 x 
+- 1 x Plug tomada Fêmea
+- 1 x Plug tomada Macho
+- 1 x Relé 5V/110V
+- 2 x Botão Tátil
+- 2 x Conector Borne de dois terminais
+- 1 x Soquete para CI de 8 pernas
+- 1 x LED alto brilho
+- 1 x Receptor IR
+- 1 x Controle IR
+- 1 x Capacitor de cerâmica 104
+- 1 x Capacitor eletrolítico de 
+- 1 x Case para montar tudo (disponível para impressão 3D)
+- 2 x Resistor 68Ω
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
